@@ -75,6 +75,7 @@ To adjust the graph view to make it easier to see branching and merging, follow 
 2. Click the picture of the branch icon with the word "Auto" next to it.
 3. From the dropdown menu at the top of the screen, choose "All".
 4. This will display all branches and their commits in the graph view.
+// here are my new changes 
 
 ![Adjusting the Graph View](doc-images/adjust-graph-view.png)
 
